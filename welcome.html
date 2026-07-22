@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Welcome</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Poppins:wght@400;600&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    height: 100vh;
+    width: 100%;
+    background: radial-gradient(circle at center, #061229 0%, #000000 80%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  /* Glowing orbs floating in background - Argentina sky blue & gold */
+  .glow-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(104,190,255,0.6), transparent 70%);
+    filter: blur(10px);
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .glow-circle.one {
+    width: 200px;
+    height: 200px;
+    top: 10%;
+    left: 8%;
+    animation-delay: 0s;
+  }
+
+  .glow-circle.two {
+    width: 260px;
+    height: 260px;
+    bottom: 10%;
+    right: 10%;
+    background: radial-gradient(circle, rgba(255,215,0,0.5), transparent 70%);
+    animation-delay: 2s;
+  }
+
+  .glow-circle.three {
+    width: 150px;
+    height: 150px;
+    bottom: 15%;
+    left: 15%;
+    background: radial-gradient(circle, rgba(104,190,255,0.4), transparent 70%);
+    animation-delay: 1s;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-25px); }
+  }
+
+  .content {
+    text-align: center;
+    z-index: 10;
+  }
+
+  .content h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 4.5rem;
+    color: #ffffff;
+    text-shadow:
+      0 0 10px #68beff,
+      0 0 20px #68beff,
+      0 0 40px #68beff,
+      0 0 80px #ffd700;
+    letter-spacing: 4px;
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+
+  .content p {
+    margin-top: 15px;
+    font-size: 1.4rem;
+    color: #cfe9ff;
+    text-shadow: 0 0 10px rgba(104,190,255,0.6);
+    letter-spacing: 2px;
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      text-shadow:
+        0 0 10px #68beff,
+        0 0 20px #68beff,
+        0 0 40px #68beff,
+        0 0 80px #ffd700;
+    }
+    50% {
+      text-shadow:
+        0 0 20px #68beff,
+        0 0 40px #68beff,
+        0 0 70px #68beff,
+        0 0 120px #ffd700;
+    }
+  }
+
+  .ball {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    display: inline-block;
+    filter: drop-shadow(0 0 15px #68beff);
+  }
+</style>
+</head>
+<body>
+
+  <div class="glow-circle one"></div>
+  <div class="glow-circle two"></div>
+  <div class="glow-circle three"></div>
+
+  <div class="content">
+    <div class="ball">🇦🇷⚽</div>
+    <h1>WELCOME</h1>
+    <p>Come on Argentina - World Champions</p>
+  </div>
+
+</body>
+</html>
